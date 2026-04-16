@@ -1,0 +1,8 @@
+# grpo_train.py
+
+
+# prepare_rl_dataset.py
+
+
+# reward_debug.py
+python reward_debug.py --input ../../data/temp/reward_debug_test.jsonl --prm-model-path ../../models/prm/reranker_like_epoch\=1_20260321_22_52/ --require-think-tags --require-solution-tags --require-step-separator

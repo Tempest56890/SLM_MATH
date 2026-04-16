@@ -1,0 +1,10 @@
+python src/sft/train_sft.py \
+  --input data/processed/sft/sft_with_reasoning_train_text.jsonl \
+  --output-dir models/sft/qwen3_0.6b_coldstart_reasoning \
+  --max-seq-length 32768 \
+  --lora-rank 16 \
+  --lora-alpha 32 \
+  --per-device-train-batch-size 1 \
+  --gradient-accumulation-steps 4 \
+  --learning-rate 2e-4 \
+  --num-train-epochs 3

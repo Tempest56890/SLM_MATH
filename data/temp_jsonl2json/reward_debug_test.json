@@ -1,0 +1,20 @@
+[
+  {
+    "question": "求极限 $\\lim_{x\\to 1}(2x-1)$。",
+    "completion": "<think>\n先分析极限。\n</think>\n将极限拆分为两部分。<<STEP>>\n由于 $2x$ 连续，代入得 $\\lim_{x\\to1}2x=2$。<<STEP>>\n常数项极限为 1。<<STEP>>\n因此原极限为 $2-1=1$。\n<SOLUTION>1</SOLUTION>",
+    "ground_truth": "1",
+    "has_ground_truth": true
+  },
+  {
+    "question": "求函数 $f(x)=x^2-2x+1$ 的最小值。",
+    "completion": "<think>\n考虑配方法。\n</think>\n$f(x)=(x-1)^2$。<<STEP>>\n所以最小值在 $x=1$ 处取得。<<STEP>>\n最小值为 0。\n<SOLUTION>0</SOLUTION>",
+    "ground_truth": "0",
+    "has_ground_truth": true
+  },
+  {
+    "question": "设函数 $f(x)=x^2$，求值域。",
+    "completion": "<think>\n根据平方非负。\n</think>\n对任意实数 $x$，有 $x^2\\ge 0$。<<STEP>>\n任意 $y\\ge0$ 都可写成 $x^2$。<<STEP>>\n故值域为 $[0,+\\infty)$。\n<SOLUTION>[0,+\\infty)</SOLUTION>",
+    "ground_truth": "[0,+\\infty)",
+    "has_ground_truth": true
+  }
+]
